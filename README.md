@@ -12,7 +12,7 @@ One portable `.exe` for Windows 10/11 x64 — nothing to install.
 
 **[Sanitar.exe — latest version](https://github.com/Traible/Sanitar-releases/releases/latest/download/Sanitar.exe)**
 
-This link always points to the newest build, so you can bookmark it or send it to colleagues. The changelog and SHA-256 of every version are on the [releases page](https://github.com/Traible/Sanitar-releases/releases).
+This link always points to the newest build, so you can bookmark it or send it to colleagues. The SHA-256 of every version is on the [releases page](https://github.com/Traible/Sanitar-releases/releases).
 
 ## How to use
 
@@ -32,5 +32,13 @@ Everything removed goes to quarantine (`C:\Sanitar`), every change is written to
 Compare it with the hash in the release notes or in `Sanitar.exe.sha256`.
 
 The file is not code-signed, so SmartScreen may warn about an unknown publisher: **More info** → **Run anyway**.
+
+## Why the release notes are brief
+
+Sanitar is shared here free of charge as a test build for computer repair shops. The release notes say only what matters to the person running it (a new version, whether to update). What Sanitar detects and how is deliberately not published: a detailed list of its checks would help malware authors get around them.
+
+If Sanitar missed something or you have a question, collect a log (**Collect log for analysis**, `Собрать лог для анализа`) and pass it to whoever gave you the link.
+
+## About
 
 Sanitar does not replace a regular antivirus. The source code is closed; this repository only publishes ready-made builds.
