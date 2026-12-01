@@ -19,9 +19,13 @@ This link always points to the newest build, so you can bookmark it or send it t
 1. Download `Sanitar.exe`, ideally to a USB stick: an infected PC may refuse to open websites.
 2. Run it and accept the administrator prompt.
 3. Choose **Scan and clean** (`Проверить и вылечить`). Sanitar shows what it found before it changes anything.
-4. Didn't help? Choose **Collect log for analysis** (`Собрать лог для анализа`) and send the zip to whoever reviews the logs. User and computer names are masked in the log.
+4. Didn't help? Choose **Collect log for analysis** (`Собрать лог для анализа`) and Sanitar offers to send it to the developer and gives you a short code to pass on; or send the zip yourself. User and computer names are always masked in the log, and nothing is sent without your consent.
 
 Everything removed goes to quarantine (`C:\Sanitar`), every change is written to a journal, and a cleanup can be undone from the menu. A system restore point is created before cleaning.
+
+## Updates
+
+Starting with version 0.1.2, Sanitar checks for a new version when the menu opens and offers **Update to version …** (`Обновить до версии …`). The new file is installed only if it carries the developer's signature, so a changed download cannot be slipped in. Older versions are updated by downloading the file again from the link above.
 
 ## Verify the file
 
@@ -37,7 +41,7 @@ The file is not code-signed, so SmartScreen may warn about an unknown publisher:
 
 Sanitar is shared here free of charge as a test build for computer repair shops. The release notes say only what matters to the person running it (a new version, whether to update). What Sanitar detects and how is deliberately not published: a detailed list of its checks would help malware authors get around them.
 
-If Sanitar missed something or you have a question, collect a log (**Collect log for analysis**, `Собрать лог для анализа`) and pass it to whoever gave you the link.
+If Sanitar missed something or you have a question, collect a log (**Collect log for analysis**, `Собрать лог для анализа`), send it to the developer when Sanitar offers, and pass the code to whoever gave you the link.
 
 ## About
 
